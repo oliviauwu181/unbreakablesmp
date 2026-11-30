@@ -1,89 +1,105 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 420" width="240" height="420">
   <defs>
     
-    <linearGradient id="bowGreen" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#86efac" />
-      <stop offset="22%" stop-color="#22c55e" />
-      <stop offset="65%" stop-color="#15803d" />
-      <stop offset="100%" stop-color="#052e16" />
-    </linearGradient>
+    <filter id="magic-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
 
-    <linearGradient id="shaftVert" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#14532d" />
-      <stop offset="22%" stop-color="#4ade80" />
-      <stop offset="42%" stop-color="#dcfce7" />
-      <stop offset="58%" stop-color="#22c55e" />
-      <stop offset="85%" stop-color="#15803d" />
-      <stop offset="100%" stop-color="#052e16" />
-    </linearGradient>
-
-    <linearGradient id="collarMetal" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#166534" />
-      <stop offset="30%" stop-color="#86efac" />
-      <stop offset="50%" stop-color="#f0fdf4" />
-      <stop offset="75%" stop-color="#16a34a" />
-      <stop offset="100%" stop-color="#052e16" />
-    </linearGradient>
-
-    <linearGradient id="toothShade" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#4ade80" />
-      <stop offset="45%" stop-color="#16a34a" />
-      <stop offset="100%" stop-color="#052e16" />
+    
+    <linearGradient id="emerald-metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6ee7b7" />
+      <stop offset="35%" stop-color="#10b981" />
+      <stop offset="75%" stop-color="#047857" />
+      <stop offset="100%" stop-color="#022c22" />
     </linearGradient>
 
     
-    <filter id="dropShadow" x="-15%" y="-10%" width="140%" height="135%">
-      <feDropShadow dx="1.5" dy="2" stdDeviation="1.2" flood-color="#030712" flood-opacity="0.65" />
-    </filter>
+    <linearGradient id="arcane-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="50%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#065f46" />
+    </linearGradient>
+
+    
+    <radialGradient id="gem-core" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="25%" stop-color="#a7f3d0" />
+      <stop offset="65%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#064e3b" />
+    </radialGradient>
   </defs>
 
-  <g filter="url(#dropShadow)">
+  
+  <circle cx="120" cy="105" r="68" fill="#10b981" opacity="0.18" filter="url(#magic-glow)" />
+
+  
+  <g stroke="url(#arcane-rim)" stroke-width="2" stroke-linejoin="round">
     
-    <path d="
-      M26 4 H38 L42 6 L45 10 V21 L42 25 L38 27 H36 V30 H37 V44 H44 V49 H37 V51 H42 V55 H37 V59 L35 61 H29 L27 59 V30 H28 V27 H26 L22 25 L19 21 V10 L22 6 Z
-    " fill="#050807" />
+    
+    <path d="M120 30 
+             C155 30, 178 58, 178 95 
+             C178 128, 154 152, 132 162 
+             L132 178 L108 178 L108 162 
+             C86 152, 62 128, 62 95 
+             C62 58, 85 30, 120 30 Z" fill="url(#emerald-metal)" />
 
     
-    <path fill-rule="evenodd" d="
-      M26.5 5.5 H37.5 L40.8 7.2 L43.5 10.5 V20.5 L40.8 23.8 L37.5 25.5 H26.5 L23.2 23.8 L20.5 20.5 V10.5 L23.2 7.2 Z
-      M28 10.5 L26 12.5 V18.5 L28 20.5 H36 L38 18.5 V12.5 L36 10.5 Z
-    " fill="url(#bowGreen)" />
+    <circle cx="120" cy="98" r="38" fill="#091512" stroke="#34d399" stroke-width="2.5" />
 
     
-    <path d="M27.5 10.5 H36.5 L38 12 V13 L36 11.2 H28.5 L26.8 13 V18.5 L26 18.5 V12.5 Z" fill="#052e16" />
-    <path d="M26.8 18.5 L28.2 19.8 H35.8 L37.2 18.5 L38 18.5 L36 20.5 H28 Z" fill="#bbf7d0" opacity="0.85" />
+    <path d="M62 92 C42 82, 36 62, 54 54 C62 66, 68 76, 72 84 Z" fill="url(#emerald-metal)" />
+    <path d="M178 92 C198 82, 204 62, 186 54 C178 66, 172 76, 168 84 Z" fill="url(#emerald-metal)" />
+    
+    
+    <path d="M120 12 L130 32 L120 26 L110 32 Z" fill="#a7f3d0" />
 
     
-    <path d="M26.8 6.5 H37.2 L40 8 L27 8 L22 11.5 V20 L21.2 19.5 V11 L24.5 7.5 Z" fill="#dcfce7" opacity="0.8" />
+    <path d="M92 178 L148 178 L142 192 L98 192 Z" fill="url(#emerald-metal)" />
+    <ellipse cx="120" cy="196" rx="20" ry="6" fill="#34d399" />
 
     
-    <rect x="27.5" y="26.5" width="9" height="3.2" rx="0.8" fill="url(#collarMetal)" />
-    <rect x="28" y="27" width="8" height="0.8" fill="#ffffff" opacity="0.7" />
-    <rect x="28" y="29" width="8" height="0.7" fill="#052e16" opacity="0.8" />
+    <path d="M113 200 L127 200 L125 365 L120 385 L115 365 Z" fill="url(#emerald-metal)" />
 
     
-    <rect x="29.5" y="29.7" width="5" height="29.5" rx="1" fill="url(#shaftVert)" />
+    <path d="M126 290 
+             L162 290 L168 302 L152 302 L152 314 L165 314 
+             L165 326 L144 326 L144 338 L168 338 L160 354 
+             L125 354 Z" fill="url(#emerald-metal)" />
+    
+    
+    <rect x="135" y="302" width="8" height="12" rx="2" fill="#091512" />
+    <circle cx="148" cy="346" r="3.5" fill="#091512" />
+  </g>
 
-    
-    <rect x="31.5" y="31.5" width="1" height="25.5" fill="#064e3b" opacity="0.55" />
-    <rect x="32.5" y="31.5" width="0.5" height="25.5" fill="#86efac" opacity="0.45" />
+  
+  <g filter="url(#magic-glow)">
+    <polygon points="120,66 140,98 120,130 100,98" fill="url(#gem-core)" stroke="#ecfdf5" stroke-width="1.5" />
+    <line x1="120" y1="66" x2="120" y2="130" stroke="#ffffff" stroke-width="1" opacity="0.6" />
+    <line x1="100" y1="98" x2="140" y2="98" stroke="#ffffff" stroke-width="1" opacity="0.6" />
+  </g>
 
-    
-    <path d="M29.5 58.2 L32 60 L34.5 58.2 V59.2 L32 60.5 L29.5 59.2 Z" fill="#052e16" />
+  
+  <g fill="#a7f3d0" filter="url(#magic-glow)">
+    <polygon points="120,218 123,225 120,232 117,225" />
+    <polygon points="120,245 123,252 120,259 117,252" />
+    <circle cx="120" cy="272" r="2.5" />
+  </g>
 
+  
+  <g fill="#a7f3d0" filter="url(#magic-glow)">
     
+    <path d="M45 130 Q50 130 50 123 Q50 130 57 130 Q50 130 50 137 Q50 130 45 130 Z" />
     
-    <path d="M34.5 44.5 H43 V48.2 H34.5 Z" fill="url(#toothShade)" />
-    <rect x="34.5" y="44.8" width="8.2" height="0.8" fill="#bbf7d0" opacity="0.75" />
-    <rect x="34.5" y="47.4" width="8.5" height="0.8" fill="#052e16" opacity="0.7" />
-
+    <path d="M188 145 Q194 145 194 137 Q194 145 202 145 Q194 145 194 153 Q194 145 188 145 Z" />
     
-    <path d="M34.5 51 H40.5 V54.2 H34.5 Z" fill="url(#toothShade)" />
-    <rect x="34.5" y="51.3" width="5.7" height="0.7" fill="#86efac" opacity="0.65" />
-    <rect x="34.5" y="53.5" width="6" height="0.7" fill="#052e16" opacity="0.7" />
-
+    <path d="M88 320 Q93 320 93 314 Q93 320 99 320 Q93 320 93 326 Q93 320 88 320 Z" />
     
-    <path d="M34.5 54.2 H37.5 V57.5 H34.5 Z" fill="url(#toothShade)" />
-    <rect x="34.5" y="56.8" width="3" height="0.7" fill="#052e16" opacity="0.7" />
+    <circle cx="175" cy="255" r="2.5" />
+    <circle cx="75" cy="215" r="2" />
+    <circle cx="155" cy="40" r="2" />
   </g>
 </svg>
