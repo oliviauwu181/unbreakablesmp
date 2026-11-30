@@ -2,10 +2,10 @@
 import { VOTE_LINKS } from './voteLinks'
 
 export const KEYS = [
-  { id: 'common', name: 'COMMON KEY', price: 50, color: '#4ade80', description: 'A key for the Common crate.', url: 'https://example.com/store/key-common' },
-  { id: 'rare', name: 'RARE KEY', price: 100, color: '#22d3ee', description: 'A key for the Rare crate.', url: 'https://example.com/store/key-rare' },
-  { id: 'epic', name: 'EPIC KEY', price: 150, color: '#c084fc', description: 'A key for the Epic crate.', url: 'https://example.com/store/key-epic' },
-  { id: 'superior', name: 'SUPERIOR KEY', price: 200, color: '#fde047', description: 'A key for the Superior crate.', url: 'https://example.com/store/key-superior' },
+  { id: 'common', name: 'COMMON KEY', price: 50, color: '#4ade80', description: 'A key for the Common crate.', url: 'https://discord.com/channels/1425544005650874469/1576866287206797382' },
+  { id: 'rare', name: 'RARE KEY', price: 100, color: '#22d3ee', description: 'A key for the Rare crate.', url: 'https://discord.com/channels/1425544005650874469/1576866287206797382' },
+  { id: 'epic', name: 'EPIC KEY', price: 150, color: '#c084fc', description: 'A key for the Epic crate.', url: 'https://discord.com/channels/1425544005650874469/1576866287206797382' },
+  { id: 'superior', name: 'SUPERIOR KEY', price: 200, color: '#fde047', description: 'A key for the Superior crate.', url: 'https://discord.com/channels/1425544005650874469/1576866287206797382' },
 ]
 
 // Not for sale: no price and no purchase url. It only opens the voting links.
