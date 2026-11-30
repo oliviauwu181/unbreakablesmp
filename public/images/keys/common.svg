@@ -1,105 +1,133 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 420" width="240" height="420">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
   <defs>
     
-    <filter id="magic-glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="5" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
-
-    
-    <linearGradient id="emerald-metal" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#6ee7b7" />
-      <stop offset="35%" stop-color="#10b981" />
-      <stop offset="75%" stop-color="#047857" />
-      <stop offset="100%" stop-color="#022c22" />
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2ecc71" />
+      <stop offset="50%" stop-color="#147a43" />
+      <stop offset="100%" stop-color="#093d20" />
+    </linearGradient>
+    <linearGradient id="emeraldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#116638" />
+      <stop offset="100%" stop-color="#062915" />
     </linearGradient>
 
     
-    <linearGradient id="arcane-rim" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#fef08a" />
-      <stop offset="50%" stop-color="#34d399" />
-      <stop offset="100%" stop-color="#065f46" />
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff099" />
+      <stop offset="40%" stop-color="#e5b842" />
+      <stop offset="80%" stop-color="#b88314" />
+      <stop offset="100%" stop-color="#704b04" />
     </linearGradient>
 
     
-    <radialGradient id="gem-core" cx="40%" cy="35%" r="65%">
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5bb8e8" />
+      <stop offset="65%" stop-color="#bde6fa" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+
+    
+    <linearGradient id="wingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#ffffff" />
-      <stop offset="25%" stop-color="#a7f3d0" />
-      <stop offset="65%" stop-color="#10b981" />
-      <stop offset="100%" stop-color="#064e3b" />
-    </radialGradient>
+      <stop offset="70%" stop-color="#e2e8e4" />
+      <stop offset="100%" stop-color="#b5c4bc" />
+    </linearGradient>
+
+    
+    <filter id="greenGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
   </defs>
 
   
-  <circle cx="120" cy="105" r="68" fill="#10b981" opacity="0.18" filter="url(#magic-glow)" />
+  <rect width="800" height="800" fill="#101815" />
 
   
-  <g stroke="url(#arcane-rim)" stroke-width="2" stroke-linejoin="round">
-    
-    
-    <path d="M120 30 
-             C155 30, 178 58, 178 95 
-             C178 128, 154 152, 132 162 
-             L132 178 L108 178 L108 162 
-             C86 152, 62 128, 62 95 
-             C62 58, 85 30, 120 30 Z" fill="url(#emerald-metal)" />
-
-    
-    <circle cx="120" cy="98" r="38" fill="#091512" stroke="#34d399" stroke-width="2.5" />
-
-    
-    <path d="M62 92 C42 82, 36 62, 54 54 C62 66, 68 76, 72 84 Z" fill="url(#emerald-metal)" />
-    <path d="M178 92 C198 82, 204 62, 186 54 C178 66, 172 76, 168 84 Z" fill="url(#emerald-metal)" />
-    
-    
-    <path d="M120 12 L130 32 L120 26 L110 32 Z" fill="#a7f3d0" />
-
-    
-    <path d="M92 178 L148 178 L142 192 L98 192 Z" fill="url(#emerald-metal)" />
-    <ellipse cx="120" cy="196" rx="20" ry="6" fill="#34d399" />
-
-    
-    <path d="M113 200 L127 200 L125 365 L120 385 L115 365 Z" fill="url(#emerald-metal)" />
-
-    
-    <path d="M126 290 
-             L162 290 L168 302 L152 302 L152 314 L165 314 
-             L165 326 L144 326 L144 338 L168 338 L160 354 
-             L125 354 Z" fill="url(#emerald-metal)" />
-    
-    
-    <rect x="135" y="302" width="8" height="12" rx="2" fill="#091512" />
-    <circle cx="148" cy="346" r="3.5" fill="#091512" />
-  </g>
+  <circle cx="400" cy="400" r="280" fill="#1ecc68" opacity="0.12" filter="url(#greenGlow)" />
 
   
-  <g filter="url(#magic-glow)">
-    <polygon points="120,66 140,98 120,130 100,98" fill="url(#gem-core)" stroke="#ecfdf5" stroke-width="1.5" />
-    <line x1="120" y1="66" x2="120" y2="130" stroke="#ffffff" stroke-width="1" opacity="0.6" />
-    <line x1="100" y1="98" x2="140" y2="98" stroke="#ffffff" stroke-width="1" opacity="0.6" />
-  </g>
+  <g transform="translate(400, 400) rotate(-42) translate(-400, -400)">
+    
+    
+    <g id="left-wing">
+      
+      <path d="M 290,220 C 180,210 110,330 140,560 C 165,490 195,430 230,390 Z" fill="url(#wingGrad)" stroke="#95a89e" stroke-width="2" />
+      <path d="M 290,235 C 195,240 145,350 175,530 C 195,470 220,415 250,380 Z" fill="url(#wingGrad)" stroke="#95a89e" stroke-width="2" />
+      <path d="M 290,250 C 215,265 180,365 210,495 C 225,445 245,400 270,370 Z" fill="url(#wingGrad)" stroke="#95a89e" stroke-width="2" />
+      
+      <path d="M 295,215 C 220,195 170,245 190,320 C 225,295 260,280 295,275 Z" fill="#ffffff" stroke="#a6b8ae" stroke-width="2" />
+      
+      <path d="M 295,210 Q 260,225 275,265 Q 290,250 295,260 Z" fill="url(#goldGrad)" />
+    </g>
 
-  
-  <g fill="#a7f3d0" filter="url(#magic-glow)">
-    <polygon points="120,218 123,225 120,232 117,225" />
-    <polygon points="120,245 123,252 120,259 117,252" />
-    <circle cx="120" cy="272" r="2.5" />
-  </g>
+    
+    <g id="right-wing" transform="translate(800, 0) scale(-1, 1)">
+      <path d="M 290,220 C 180,210 110,330 140,560 C 165,490 195,430 230,390 Z" fill="url(#wingGrad)" stroke="#95a89e" stroke-width="2" />
+      <path d="M 290,235 C 195,240 145,350 175,530 C 195,470 220,415 250,380 Z" fill="url(#wingGrad)" stroke="#95a89e" stroke-width="2" />
+      <path d="M 290,250 C 215,265 180,365 210,495 C 225,445 245,400 270,370 Z" fill="url(#wingGrad)" stroke="#95a89e" stroke-width="2" />
+      <path d="M 295,215 C 220,195 170,245 190,320 C 225,295 260,280 295,275 Z" fill="#ffffff" stroke="#a6b8ae" stroke-width="2" />
+      <path d="M 295,210 Q 260,225 275,265 Q 290,250 295,260 Z" fill="url(#goldGrad)" />
+    </g>
 
-  
-  <g fill="#a7f3d0" filter="url(#magic-glow)">
     
-    <path d="M45 130 Q50 130 50 123 Q50 130 57 130 Q50 130 50 137 Q50 130 45 130 Z" />
+    <g id="key-shaft">
+      
+      <path d="M 365,375 L 435,375 L 435,620 L 505,620 L 505,655 L 470,655 L 470,680 L 505,680 L 505,715 L 365,715 Z" fill="url(#goldGrad)" stroke="#593a02" stroke-width="3" stroke-linejoin="round" />
+      
+      
+      <path d="M 374,380 L 426,380 L 426,629 L 496,629 L 496,646 L 461,646 L 461,689 L 496,689 L 496,706 L 374,706 Z" fill="url(#emeraldGrad)" />
+
+      
+      <path d="M 385,565 L 415,565 L 415,695 L 385,695 Z" fill="url(#emeraldDark)" stroke="#e5b842" stroke-width="1.5" />
+      <polygon points="400,590 410,605 400,620 390,605" fill="#2ecc71" stroke="#fff099" stroke-width="1.5" />
+      <polygon points="400,645 410,660 400,675 390,660" fill="#2ecc71" stroke="#fff099" stroke-width="1.5" />
+
+      
+      <text x="400" y="475" transform="rotate(90, 400, 475)" font-family="&#39;Segoe UI&#39;, Arial, sans-serif" font-weight="800" font-size="34" letter-spacing="1.5" text-anchor="middle" fill="#fff099" stroke="#593a02" stroke-width="1">
+        Common
+      </text>
+    </g>
+
     
-    <path d="M188 145 Q194 145 194 137 Q194 145 202 145 Q194 145 194 153 Q194 145 188 145 Z" />
+    <g id="key-collar">
+      <rect x="355" y="348" width="90" height="32" rx="6" fill="url(#goldGrad)" stroke="#593a02" stroke-width="2.5" />
+      
+      <polygon points="400,352 414,364 400,376 386,364" fill="#2ecc71" stroke="#ffffff" stroke-width="1.5" />
+    </g>
+
     
-    <path d="M88 320 Q93 320 93 314 Q93 320 99 320 Q93 320 93 326 Q93 320 88 320 Z" />
-    
-    <circle cx="175" cy="255" r="2.5" />
-    <circle cx="75" cy="215" r="2" />
-    <circle cx="155" cy="40" r="2" />
+    <g id="key-head">
+      
+      <rect x="290" y="135" width="220" height="215" rx="16" fill="url(#goldGrad)" stroke="#593a02" stroke-width="3" />
+      
+      <rect x="302" y="147" width="196" height="191" rx="10" fill="url(#emeraldGrad)" stroke="#fff099" stroke-width="2" />
+      
+      
+      <rect x="332" y="177" width="136" height="131" rx="6" fill="url(#goldGrad)" />
+
+      
+      <g id="sky-window">
+        <rect x="340" y="185" width="120" height="115" rx="4" fill="url(#skyGrad)" />
+        
+        <ellipse cx="375" cy="275" rx="35" ry="15" fill="#ffffff" opacity="0.85" />
+        <ellipse cx="425" cy="280" rx="38" ry="16" fill="#ffffff" opacity="0.9" />
+        <ellipse cx="400" cy="265" rx="30" ry="12" fill="#ffffff" opacity="0.7" />
+        
+        <path d="M 388,225 Q 395,218 400,224 Q 405,218 412,225 Q 405,222 400,227 Q 395,222 388,225 Z" fill="#2c4c5e" />
+        <path d="M 358,242 Q 363,237 367,241 Q 371,237 376,242 Q 371,240 367,244 Q 363,240 358,242 Z" fill="#3a6075" />
+        <path d="M 422,238 Q 427,233 431,237 Q 435,233 440,238 Q 435,236 431,240 Q 427,236 422,238 Z" fill="#3a6075" />
+      </g>
+
+      
+      <polygon points="400,125 418,143 400,161 382,143" fill="#2ecc71" stroke="#fff099" stroke-width="2.5" />
+      
+      
+      <polygon points="316,153 324,161 316,169 308,161" fill="#7dffb3" />
+      <polygon points="484,153 492,161 484,169 476,161" fill="#7dffb3" />
+      <polygon points="316,315 324,323 316,331 308,323" fill="#7dffb3" />
+      <polygon points="484,315 492,323 484,331 476,323" fill="#7dffb3" />
+    </g>
+
   </g>
 </svg>
