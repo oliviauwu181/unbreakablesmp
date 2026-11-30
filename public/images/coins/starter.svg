@@ -2,8 +2,8 @@
   <defs>
     
     <filter id="bronzeAura" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="4.5" result="outerBlur" />
-      <feFlood flood-color="#ff9d3b" flood-opacity="0.92" result="glowColor" />
+      <feGaussianBlur stdDeviation="4.8" result="outerBlur" />
+      <feFlood flood-color="#ff9d3b" flood-opacity="0.95" result="glowColor" />
       <feComposite in="glowColor" in2="outerBlur" operator="in" result="coloredGlow" />
       <feMerge>
         <feMergeNode in="coloredGlow" />
@@ -14,8 +14,8 @@
 
     
     <filter id="bronzeBloom" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="1.2" result="bloom" />
-      <feFlood flood-color="#ffbe78" flood-opacity="0.85" result="bloomColor" />
+      <feGaussianBlur stdDeviation="1.3" result="bloom" />
+      <feFlood flood-color="#ffbe78" flood-opacity="0.9" result="bloomColor" />
       <feComposite in="bloomColor" in2="bloom" operator="in" result="coloredBloom" />
       <feMerge>
         <feMergeNode in="coloredBloom" />
@@ -28,7 +28,7 @@
   <g transform="translate(8, 8)">
 
     
-    <g fill="#ff9d3b" opacity="0.85" filter="url(#bronzeAura)">
+    <g fill="#ff9d3b" opacity="0.88" filter="url(#bronzeAura)">
       <rect x="20" y="8" width="24" height="46" />
       <rect x="14" y="10" width="36" height="42" />
       <rect x="10" y="14" width="44" height="34" />
@@ -118,51 +118,51 @@
       
       <g fill="#4a230d">
         
-        <rect x="24" y="27" width="2" height="12" />
-        <rect x="27" y="27" width="2" height="12" />
-        <rect x="25" y="37" width="3" height="2" />
+        <rect x="23" y="26" width="2" height="13" />
+        <rect x="27" y="26" width="2" height="13" />
+        <rect x="24" y="37" width="4" height="2" />
         
-        <rect x="30" y="27" width="2" height="12" />
-        <rect x="32" y="29" width="1" height="3" />
+        <rect x="30" y="26" width="2" height="13" />
+        <rect x="32" y="28" width="1" height="3" />
         <rect x="33" y="31" width="1" height="3" />
-        <rect x="34" y="27" width="2" height="12" />
+        <rect x="34" y="26" width="2" height="13" />
         
-        <rect x="37" y="27" width="2" height="12" />
-        <rect x="39" y="27" width="2" height="2" />
-        <rect x="40" y="29" width="2" height="2" />
-        <rect x="39" y="32" width="2" height="2" />
-        <rect x="40" y="34" width="2" height="3" />
-        <rect x="39" y="37" width="2" height="2" />
+        <rect x="37" y="26" width="2" height="13" />
+        <rect x="39" y="26" width="3" height="2" />
+        <rect x="41" y="28" width="2" height="3" />
+        <rect x="39" y="31" width="3" height="2" />
+        <rect x="41" y="33" width="2" height="4" />
+        <rect x="39" y="37" width="3" height="2" />
       </g>
 
       
       <g fill="#ffae5c" filter="url(#bronzeBloom)">
         
-        <rect x="23" y="26" width="2" height="12" />
-        <rect x="26" y="26" width="2" height="12" />
-        <rect x="24" y="36" width="3" height="2" />
+        <rect x="22" y="25" width="2" height="13" />
+        <rect x="26" y="25" width="2" height="13" />
+        <rect x="23" y="36" width="4" height="2" />
         
-        <rect x="29" y="26" width="2" height="12" />
-        <rect x="31" y="28" width="1" height="3" />
+        <rect x="29" y="25" width="2" height="13" />
+        <rect x="31" y="27" width="1" height="3" />
         <rect x="32" y="30" width="1" height="3" />
-        <rect x="33" y="26" width="2" height="12" />
+        <rect x="33" y="25" width="2" height="13" />
         
-        <rect x="36" y="26" width="2" height="12" />
-        <rect x="38" y="26" width="2" height="2" />
-        <rect x="39" y="28" width="2" height="2" />
-        <rect x="38" y="31" width="2" height="2" />
-        <rect x="39" y="33" width="2" height="3" />
-        <rect x="38" y="36" width="2" height="2" />
+        <rect x="36" y="25" width="2" height="13" />
+        <rect x="38" y="25" width="3" height="2" />
+        <rect x="40" y="27" width="2" height="3" />
+        <rect x="38" y="30" width="3" height="2" />
+        <rect x="40" y="32" width="2" height="4" />
+        <rect x="38" y="36" width="3" height="2" />
       </g>
 
       
       <g fill="#ffe3bd">
-        <rect x="23" y="26" width="2" height="1" />
-        <rect x="26" y="26" width="2" height="1" />
-        <rect x="29" y="26" width="2" height="1" />
-        <rect x="33" y="26" width="2" height="1" />
-        <rect x="36" y="26" width="4" height="1" />
-        <rect x="38" y="31" width="2" height="1" />
+        <rect x="22" y="25" width="2" height="1" />
+        <rect x="26" y="25" width="2" height="1" />
+        <rect x="29" y="25" width="2" height="1" />
+        <rect x="33" y="25" width="2" height="1" />
+        <rect x="36" y="25" width="5" height="1" />
+        <rect x="38" y="30" width="3" height="1" />
       </g>
     </g>
 
