@@ -5,7 +5,7 @@ export const SITE = {
   serverIp: 'play.unbreakablesmp.fun',
 
   // Replace with your real invite, e.g. 'https://discord.gg/abc123'
-  discordUrl: 'https://discord.gg/REPLACE_ME',
+  discordUrl: 'https://discord.gg/qd9Rhsfncf',
 
   // Put your wallpaper at public/images/background.jpg (see README).
   // Until that file exists, the built-in background below is shown.
