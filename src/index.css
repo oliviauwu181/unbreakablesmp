@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #07090a;
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --animate-rise: rise 0.8s ease-out both;
+  --animate-float: float 4s ease-in-out infinite;
+
+  @keyframes rise { from { opacity: 0; transform: translateY(20px); } }
+  @keyframes float { 50% { transform: translateY(-8px); } }
+}
+
+html { scroll-behavior: smooth; background: var(--color-ink); }
+body { color: white; font-family: var(--font-sans); overflow-x: hidden; }
+:focus-visible { outline: 2px solid #34d399; outline-offset: 3px; }
+
+.hero-title { font-size: clamp(2.25rem, 10.5vw, 6.5rem); }
+
+@layer components {
+  .glass {
+    background: rgb(12 16 17 / 0.65);
+    border: 1px solid rgb(255 255 255 / 0.1);
+    border-radius: 1rem;
+    backdrop-filter: blur(10px);
+  }
+  .card-hover { transition: transform .3s, border-color .3s, box-shadow .3s; }
+  .card-hover:hover {
+    transform: translateY(-6px);
+    border-color: rgb(52 211 153 / 0.5);
+    box-shadow: 0 12px 40px rgb(16 185 129 / 0.2);
+  }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+    padding: .75rem 1.75rem; border-radius: .75rem; font-weight: 700; cursor: pointer;
+    transition: transform .2s, box-shadow .2s, background-color .2s, border-color .2s;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:disabled { opacity: .6; cursor: wait; transform: none; }
+  .btn-primary { background: #34d399; color: #03140d; box-shadow: 0 0 20px rgb(52 211 153 / .35); }
+  .btn-primary:hover { background: #6ee7b7; box-shadow: 0 0 32px rgb(52 211 153 / .6); }
+  .btn-ghost { background: rgb(255 255 255 / .06); border: 1px solid rgb(255 255 255 / .2); }
+  .btn-ghost:hover { border-color: #34d399; background: rgb(52 211 153 / .12); }
+}
+
+/* Rank cards: each card sets --rank to its colour */
+.rank-card {
+  border-color: color-mix(in srgb, var(--rank) 40%, transparent);
+  box-shadow: 0 0 24px color-mix(in srgb, var(--rank) 14%, transparent);
+  transition: transform .3s, border-color .3s, box-shadow .3s;
+}
+.rank-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--rank);
+  box-shadow: 0 12px 44px color-mix(in srgb, var(--rank) 35%, transparent);
+}
+.rank-banner {
+  background:
+    radial-gradient(circle at 50% 0, color-mix(in srgb, var(--rank) 30%, transparent), transparent 70%),
+    repeating-conic-gradient(rgb(255 255 255 / .035) 0 25%, transparent 0 50%) 0 0 / 32px 32px;
+  border-bottom: 1px solid color-mix(in srgb, var(--rank) 30%, transparent);
+}
+.rank-row { display: flex; justify-content: space-between; align-items: center; gap: .75rem; border-radius: .5rem; background: rgb(255 255 255 / .04); padding: .5rem .75rem; }
+.rank-row dt { display: flex; align-items: center; gap: .5rem; color: #a1a1aa; }
+.rank-row dd { text-align: right; }
+.rank-btn { background: var(--rank); color: #0a0a0a; }
+.rank-btn:hover { box-shadow: 0 0 28px color-mix(in srgb, var(--rank) 60%, transparent); }
+
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s, transform .7s; }
+.reveal.is-visible { opacity: 1; transform: none; }
+
+.particle {
+  position: absolute; bottom: -10px; background: #6ee7b7; opacity: 0;
+  box-shadow: 0 0 8px #34d399;
+  animation: ember linear infinite;
+}
+@keyframes ember {
+  15% { opacity: .7; }
+  80% { opacity: .3; }
+  to { transform: translate3d(30px, -90vh, 0) rotate(180deg); opacity: 0; }
+}
+.toast-in { animation: rise .3s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal { opacity: 1; transform: none; }
+}
