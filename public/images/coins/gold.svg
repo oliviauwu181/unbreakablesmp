@@ -1,1 +1,196 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 48 48" shape-rendering="crispEdges"><rect x="24" y="26" width="4" height="4" fill="#f59e0b"/><rect x="28" y="26" width="4" height="4" fill="#050807"/><rect x="32" y="26" width="4" height="4" fill="#f59e0b"/><rect x="36" y="26" width="4" height="4" fill="#f59e0b"/><rect x="20" y="30" width="4" height="4" fill="#050807"/><rect x="24" y="30" width="4" height="4" fill="#050807"/><rect x="28" y="30" width="4" height="4" fill="#050807"/><rect x="32" y="30" width="4" height="4" fill="#050807"/><rect x="36" y="30" width="4" height="4" fill="#050807"/><rect x="40" y="30" width="4" height="4" fill="#050807"/><rect x="20" y="34" width="4" height="4" fill="#f59e0b"/><rect x="24" y="34" width="4" height="4" fill="#050807"/><rect x="28" y="34" width="4" height="4" fill="#f59e0b"/><rect x="32" y="34" width="4" height="4" fill="#f59e0b"/><rect x="36" y="34" width="4" height="4" fill="#050807"/><rect x="40" y="34" width="4" height="4" fill="#fef3c7"/><rect x="24" y="38" width="4" height="4" fill="#050807"/><rect x="28" y="38" width="4" height="4" fill="#050807"/><rect x="32" y="38" width="4" height="4" fill="#050807"/><rect x="36" y="38" width="4" height="4" fill="#050807"/><rect x="8" y="30" width="4" height="4" fill="#050807"/><rect x="12" y="30" width="4" height="4" fill="#050807"/><rect x="16" y="30" width="4" height="4" fill="#050807"/><rect x="4" y="34" width="4" height="4" fill="#050807"/><rect x="8" y="34" width="4" height="4" fill="#fef3c7"/><rect x="12" y="34" width="4" height="4" fill="#fef3c7"/><rect x="16" y="34" width="4" height="4" fill="#fef3c7"/><rect x="4" y="38" width="4" height="4" fill="#050807"/><rect x="8" y="38" width="4" height="4" fill="#f59e0b"/><rect x="12" y="38" width="4" height="4" fill="#f59e0b"/><rect x="16" y="38" width="4" height="4" fill="#f59e0b"/><rect x="20" y="38" width="4" height="4" fill="#b45309"/><rect x="8" y="42" width="4" height="4" fill="#050807"/><rect x="12" y="42" width="4" height="4" fill="#050807"/><rect x="16" y="42" width="4" height="4" fill="#050807"/><rect x="20" y="42" width="4" height="4" fill="#050807"/><rect x="44" y="30" width="4" height="4" fill="#050807"/><rect x="48" y="30" width="4" height="4" fill="#050807"/><rect x="52" y="30" width="4" height="4" fill="#050807"/><rect x="44" y="34" width="4" height="4" fill="#fef3c7"/><rect x="48" y="34" width="4" height="4" fill="#fef3c7"/><rect x="52" y="34" width="4" height="4" fill="#f59e0b"/><rect x="56" y="34" width="4" height="4" fill="#050807"/><rect x="40" y="38" width="4" height="4" fill="#f59e0b"/><rect x="44" y="38" width="4" height="4" fill="#f59e0b"/><rect x="48" y="38" width="4" height="4" fill="#f59e0b"/><rect x="52" y="38" width="4" height="4" fill="#b45309"/><rect x="56" y="38" width="4" height="4" fill="#050807"/><rect x="40" y="42" width="4" height="4" fill="#050807"/><rect x="44" y="42" width="4" height="4" fill="#050807"/><rect x="48" y="42" width="4" height="4" fill="#050807"/><rect x="52" y="42" width="4" height="4" fill="#050807"/><rect x="16" y="18" width="4" height="4" fill="#050807"/><rect x="20" y="18" width="4" height="4" fill="#050807"/><rect x="24" y="18" width="4" height="4" fill="#050807"/><rect x="28" y="18" width="4" height="4" fill="#050807"/><rect x="12" y="22" width="4" height="4" fill="#050807"/><rect x="16" y="22" width="4" height="4" fill="#fef3c7"/><rect x="20" y="22" width="4" height="4" fill="#fef3c7"/><rect x="24" y="22" width="4" height="4" fill="#fef3c7"/><rect x="28" y="22" width="4" height="4" fill="#050807"/><rect x="32" y="22" width="4" height="4" fill="#fef3c7"/><rect x="12" y="26" width="4" height="4" fill="#050807"/><rect x="16" y="26" width="4" height="4" fill="#f59e0b"/><rect x="20" y="26" width="4" height="4" fill="#f59e0b"/><rect x="32" y="18" width="4" height="4" fill="#050807"/><rect x="36" y="18" width="4" height="4" fill="#050807"/><rect x="40" y="18" width="4" height="4" fill="#050807"/><rect x="44" y="18" width="4" height="4" fill="#050807"/><rect x="36" y="22" width="4" height="4" fill="#fef3c7"/><rect x="40" y="22" width="4" height="4" fill="#fef3c7"/><rect x="44" y="22" width="4" height="4" fill="#f59e0b"/><rect x="48" y="22" width="4" height="4" fill="#050807"/><rect x="40" y="26" width="4" height="4" fill="#f59e0b"/><rect x="44" y="26" width="4" height="4" fill="#b45309"/><rect x="48" y="26" width="4" height="4" fill="#050807"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="800" height="800">
+  <defs>
+    
+    <filter id="goldAura" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4.8" result="outerBlur" />
+      <feFlood flood-color="#ffd426" flood-opacity="0.95" result="glowColor" />
+      <feComposite in="glowColor" in2="outerBlur" operator="in" result="coloredGlow" />
+      <feMerge>
+        <feMergeNode in="coloredGlow" />
+        <feMergeNode in="coloredGlow" />
+        <feMergeNode in="coloredGlow" />
+      </feMerge>
+    </filter>
+
+    
+    <filter id="goldBloom" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.3" result="bloom" />
+      <feFlood flood-color="#fff08a" flood-opacity="0.92" result="bloomColor" />
+      <feComposite in="bloomColor" in2="bloom" operator="in" result="coloredBloom" />
+      <feMerge>
+        <feMergeNode in="coloredBloom" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <g transform="translate(8, 8)">
+
+    
+    <g fill="#ffd426" opacity="0.88" filter="url(#goldAura)">
+      <rect x="20" y="8" width="24" height="46" />
+      <rect x="14" y="10" width="36" height="42" />
+      <rect x="10" y="14" width="44" height="34" />
+      <rect x="8" y="20" width="48" height="22" />
+    </g>
+
+    
+    <g fill="#382203" opacity="0.45">
+      <rect x="18" y="58" width="28" height="2" />
+      <rect x="22" y="60" width="20" height="2" />
+    </g>
+
+    
+    <g id="coin-outline">
+      <rect x="20" y="6" width="24" height="2" fill="#382203" />
+      <rect x="20" y="54" width="24" height="2" fill="#382203" />
+      <rect x="6" y="20" width="2" height="24" fill="#382203" />
+      <rect x="54" y="20" width="2" height="24" fill="#382203" />
+
+      <rect x="14" y="8" width="6" height="2" fill="#382203" />
+      <rect x="44" y="8" width="6" height="2" fill="#382203" />
+      <rect x="10" y="10" width="4" height="2" fill="#382203" />
+      <rect x="50" y="10" width="4" height="2" fill="#382203" />
+      <rect x="8" y="14" width="2" height="6" fill="#382203" />
+      <rect x="54" y="14" width="2" height="6" fill="#382203" />
+
+      <rect x="14" y="52" width="6" height="2" fill="#382203" />
+      <rect x="44" y="52" width="6" height="2" fill="#382203" />
+      <rect x="10" y="50" width="4" height="2" fill="#382203" />
+      <rect x="50" y="50" width="4" height="2" fill="#382203" />
+      <rect x="8" y="44" width="2" height="6" fill="#382203" />
+      <rect x="54" y="44" width="2" height="6" fill="#382203" />
+
+      
+      <rect x="12" y="54" width="40" height="2" fill="#382203" />
+      <rect x="16" y="56" width="32" height="2" fill="#613d05" />
+    </g>
+
+    
+    <g id="coin-base">
+      <rect x="20" y="8" width="24" height="46" fill="#e09f12" />
+      <rect x="14" y="10" width="36" height="42" fill="#e09f12" />
+      <rect x="10" y="14" width="44" height="34" fill="#e09f12" />
+      <rect x="8" y="20" width="48" height="22" fill="#e09f12" />
+    </g>
+
+    
+    <g id="rim-highlights" filter="url(#goldBloom)">
+      <rect x="20" y="8" width="24" height="2" fill="#ffe047" />
+      <rect x="14" y="10" width="6" height="2" fill="#ffe047" />
+      <rect x="44" y="10" width="6" height="2" fill="#f5bd1f" />
+      <rect x="22" y="10" width="18" height="2" fill="#fff7b8" />
+
+      <rect x="8" y="20" width="2" height="22" fill="#f5bd1f" />
+      <rect x="10" y="14" width="2" height="6" fill="#ffe047" />
+      <rect x="10" y="22" width="2" height="14" fill="#fff7b8" />
+    </g>
+
+    
+    <g id="rim-shadows">
+      <rect x="52" y="20" width="2" height="24" fill="#9c6607" />
+      <rect x="50" y="44" width="2" height="6" fill="#9c6607" />
+      <rect x="50" y="14" width="2" height="6" fill="#9c6607" />
+
+      <rect x="20" y="50" width="24" height="2" fill="#9c6607" />
+      <rect x="14" y="48" width="6" height="2" fill="#9c6607" />
+      <rect x="44" y="48" width="6" height="2" fill="#9c6607" />
+      <rect x="18" y="52" width="28" height="2" fill="#613d05" />
+      <rect x="52" y="42" width="2" height="8" fill="#613d05" />
+    </g>
+
+    
+    <g id="inner-ring">
+      <rect x="20" y="14" width="24" height="2" fill="#613d05" />
+      <rect x="14" y="20" width="2" height="24" fill="#613d05" />
+      <rect x="16" y="16" width="4" height="4" fill="#613d05" />
+      <rect x="44" y="16" width="4" height="4" fill="#9c6607" />
+      <rect x="16" y="44" width="4" height="4" fill="#9c6607" />
+      <rect x="44" y="44" width="4" height="4" fill="#f5bd1f" />
+
+      <rect x="20" y="48" width="24" height="2" fill="#f5bd1f" />
+      <rect x="48" y="20" width="2" height="24" fill="#f5bd1f" />
+    </g>
+
+    
+    <g id="center-unb-text">
+      
+      <g fill="#613d05">
+        
+        <rect x="23" y="26" width="2" height="13" />
+        <rect x="27" y="26" width="2" height="13" />
+        <rect x="24" y="37" width="4" height="2" />
+        
+        <rect x="30" y="26" width="2" height="13" />
+        <rect x="32" y="28" width="1" height="3" />
+        <rect x="33" y="31" width="1" height="3" />
+        <rect x="34" y="26" width="2" height="13" />
+        
+        <rect x="37" y="26" width="2" height="13" />
+        <rect x="39" y="26" width="3" height="2" />
+        <rect x="41" y="28" width="2" height="3" />
+        <rect x="39" y="31" width="3" height="2" />
+        <rect x="41" y="33" width="2" height="4" />
+        <rect x="39" y="37" width="3" height="2" />
+      </g>
+
+      
+      <g fill="#ffe75e" filter="url(#goldBloom)">
+        
+        <rect x="22" y="25" width="2" height="13" />
+        <rect x="26" y="25" width="2" height="13" />
+        <rect x="23" y="36" width="4" height="2" />
+        
+        <rect x="29" y="25" width="2" height="13" />
+        <rect x="31" y="27" width="1" height="3" />
+        <rect x="32" y="30" width="1" height="3" />
+        <rect x="33" y="25" width="2" height="13" />
+        
+        <rect x="36" y="25" width="2" height="13" />
+        <rect x="38" y="25" width="3" height="2" />
+        <rect x="40" y="27" width="2" height="3" />
+        <rect x="38" y="30" width="3" height="2" />
+        <rect x="40" y="32" width="2" height="4" />
+        <rect x="38" y="36" width="3" height="2" />
+      </g>
+
+      
+      <g fill="#fffbe0">
+        <rect x="22" y="25" width="2" height="1" />
+        <rect x="26" y="25" width="2" height="1" />
+        <rect x="29" y="25" width="2" height="1" />
+        <rect x="33" y="25" width="2" height="1" />
+        <rect x="36" y="25" width="5" height="1" />
+        <rect x="38" y="30" width="3" height="1" />
+      </g>
+    </g>
+
+    
+    <g id="corner-studs">
+      <rect x="14" y="14" width="4" height="4" fill="#613d05" />
+      <rect x="14" y="14" width="2" height="2" fill="#fff7b8" />
+
+      <rect x="46" y="14" width="4" height="4" fill="#613d05" />
+      <rect x="46" y="14" width="2" height="2" fill="#ffe047" />
+
+      <rect x="14" y="46" width="4" height="4" fill="#613d05" />
+      <rect x="14" y="46" width="2" height="2" fill="#f5bd1f" />
+
+      <rect x="46" y="46" width="4" height="4" fill="#613d05" />
+      <rect x="46" y="46" width="2" height="2" fill="#9c6607" />
+    </g>
+
+    
+    <g id="pixel-sparkles" filter="url(#goldBloom)">
+      <rect x="16" y="11" width="2" height="2" fill="#ffffff" />
+      <rect x="12" y="17" width="2" height="2" fill="#ffffff" />
+      <rect x="44" y="47" width="2" height="2" fill="#fff7b8" />
+      <rect x="4" y="12" width="2" height="2" fill="#fff08a" />
+      <rect x="57" y="10" width="2" height="2" fill="#ffffff" />
+      <rect x="58" y="48" width="2" height="2" fill="#ffd426" />
+      <rect x="5" y="46" width="2" height="2" fill="#fff08a" />
+    </g>
+
+  </g>
+</svg>
