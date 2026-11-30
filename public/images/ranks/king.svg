@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="800" height="800">
   <defs>
     
-    <filter id="dukeAura" x="-50%" y="-50%" width="200%" height="200%">
+    <filter id="kingAura" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="4.5" result="outerBlur" />
-      <feFlood flood-color="#ff38b8" flood-opacity="0.92" result="glowColor" />
+      <feFlood flood-color="#ffd41c" flood-opacity="0.92" result="glowColor" />
       <feComposite in="glowColor" in2="outerBlur" operator="in" result="coloredGlow" />
       <feMerge>
         <feMergeNode in="coloredGlow" />
@@ -13,9 +13,9 @@
     </filter>
 
     
-    <filter id="dukeBloom" x="-40%" y="-40%" width="180%" height="180%">
+    <filter id="kingBloom" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="1.2" result="bloom" />
-      <feFlood flood-color="#ff9ce0" flood-opacity="0.9" result="bloomColor" />
+      <feFlood flood-color="#fff078" flood-opacity="0.9" result="bloomColor" />
       <feComposite in="bloomColor" in2="bloom" operator="in" result="coloredBloom" />
       <feMerge>
         <feMergeNode in="coloredBloom" />
@@ -24,9 +24,9 @@
     </filter>
 
     
-    <filter id="pinkVisorGlow" x="-60%" y="-60%" width="220%" height="220%">
+    <filter id="yellowVisorGlow" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="1.6" result="vBlur" />
-      <feFlood flood-color="#ff9ee3" flood-opacity="0.95" result="vColor" />
+      <feFlood flood-color="#fff385" flood-opacity="0.95" result="vColor" />
       <feComposite in="vColor" in2="vBlur" operator="in" result="coloredVisor" />
       <feMerge>
         <feMergeNode in="coloredVisor" />
@@ -40,84 +40,87 @@
   <g transform="translate(8, 6)">
 
     
-    <g fill="#ff38b8" opacity="0.82" filter="url(#dukeAura)">
-      <rect x="22" y="4" width="20" height="12" />
+    <g fill="#ffd41c" opacity="0.82" filter="url(#kingAura)">
+      <rect x="22" y="3" width="20" height="13" />
       <rect x="20" y="16" width="24" height="20" />
       <rect x="10" y="36" width="44" height="24" />
       <rect x="20" y="56" width="24" height="10" />
     </g>
 
     
-    <g fill="#26041b" opacity="0.45">
+    <g fill="#2b1d02" opacity="0.45">
       <rect x="18" y="66" width="28" height="2" />
       <rect x="22" y="68" width="20" height="2" />
     </g>
 
     
-    <g id="duke-coronet" filter="url(#dukeBloom)">
+    <g id="king-crown" filter="url(#kingBloom)">
       
-      <rect x="22" y="5" width="2" height="5" fill="#26041b" />
-      <rect x="27" y="4" width="2" height="6" fill="#26041b" />
-      <rect x="31" y="3" width="2" height="7" fill="#26041b" />
-      <rect x="35" y="4" width="2" height="6" fill="#26041b" />
-      <rect x="40" y="5" width="2" height="5" fill="#26041b" />
-      <rect x="22" y="10" width="20" height="2" fill="#26041b" />
+      <rect x="22" y="4" width="2" height="6" fill="#2b1d02" />
+      <rect x="27" y="3" width="2" height="7" fill="#2b1d02" />
+      <rect x="31" y="2" width="2" height="8" fill="#2b1d02" />
+      <rect x="35" y="3" width="2" height="7" fill="#2b1d02" />
+      <rect x="40" y="4" width="2" height="6" fill="#2b1d02" />
+      <rect x="22" y="10" width="20" height="2" fill="#2b1d02" />
 
       
-      <rect x="23" y="6" width="1" height="4" fill="#ff9ee3" />
-      <rect x="28" y="5" width="1" height="5" fill="#ffc4ee" />
-      <rect x="32" y="4" width="1" height="6" fill="#ffffff" />
-      <rect x="36" y="5" width="1" height="5" fill="#ff78d4" />
-      <rect x="40" y="6" width="1" height="4" fill="#ff52c6" />
-      <rect x="24" y="8" width="16" height="3" fill="#d9239c" />
-      <rect x="25" y="8" width="14" height="1" fill="#ffb8e9" />
+      <rect x="23" y="5" width="1" height="5" fill="#fff078" />
+      <rect x="28" y="4" width="1" height="6" fill="#fff7ab" />
+      <rect x="32" y="3" width="1" height="7" fill="#ffffff" />
+      <rect x="36" y="4" width="1" height="6" fill="#ffe638" />
+      <rect x="40" y="5" width="1" height="5" fill="#ffd014" />
+      <rect x="24" y="8" width="16" height="3" fill="#e6ac00" />
+      <rect x="25" y="8" width="14" height="1" fill="#fff7b8" />
+
       
       <rect x="31" y="9" width="2" height="2" fill="#ffffff" />
+      <rect x="26" y="9" width="1" height="1" fill="#fffbe0" />
+      <rect x="37" y="9" width="1" height="1" fill="#fffbe0" />
     </g>
 
     
-    <g id="duke-helmet">
+    <g id="king-helmet">
       
-      <rect x="22" y="12" width="20" height="2" fill="#26041b" />
-      <rect x="20" y="14" width="2" height="20" fill="#26041b" />
-      <rect x="42" y="14" width="2" height="20" fill="#26041b" />
-      <rect x="22" y="34" width="20" height="2" fill="#26041b" />
-      <rect x="24" y="36" width="16" height="2" fill="#26041b" />
+      <rect x="22" y="12" width="20" height="2" fill="#2b1d02" />
+      <rect x="20" y="14" width="2" height="20" fill="#2b1d02" />
+      <rect x="42" y="14" width="2" height="20" fill="#2b1d02" />
+      <rect x="22" y="34" width="20" height="2" fill="#2b1d02" />
+      <rect x="24" y="36" width="16" height="2" fill="#2b1d02" />
 
       
-      <rect x="22" y="14" width="20" height="20" fill="#c71c8e" />
-      <rect x="24" y="34" width="16" height="2" fill="#9c126e" />
+      <rect x="22" y="14" width="20" height="20" fill="#d99b09" />
+      <rect x="24" y="34" width="16" height="2" fill="#b37c04" />
 
       
-      <rect x="22" y="14" width="20" height="2" fill="#ff54c6" />
-      <rect x="24" y="14" width="14" height="2" fill="#ffb8e9" />
-      <rect x="22" y="16" width="2" height="16" fill="#eb38b0" />
-      <rect x="22" y="16" width="2" height="8" fill="#ff94de" />
+      <rect x="22" y="14" width="20" height="2" fill="#ffe033" />
+      <rect x="24" y="14" width="14" height="2" fill="#fff7b8" />
+      <rect x="22" y="16" width="2" height="16" fill="#f5be18" />
+      <rect x="22" y="16" width="2" height="8" fill="#fff078" />
 
       
-      <rect x="40" y="16" width="2" height="18" fill="#730a50" />
-      <rect x="22" y="32" width="20" height="2" fill="#730a50" />
-      <rect x="38" y="30" width="4" height="4" fill="#4d0535" />
+      <rect x="40" y="16" width="2" height="18" fill="#855a02" />
+      <rect x="22" y="32" width="20" height="2" fill="#855a02" />
+      <rect x="38" y="30" width="4" height="4" fill="#593b01" />
 
       
-      <rect x="31" y="16" width="2" height="16" fill="#ff6ed0" />
-      <rect x="31" y="16" width="1" height="14" fill="#ffd6f2" />
-      <rect x="33" y="16" width="1" height="16" fill="#820c5b" />
+      <rect x="31" y="16" width="2" height="16" fill="#ffea4d" />
+      <rect x="31" y="16" width="1" height="14" fill="#fffbe0" />
+      <rect x="33" y="16" width="1" height="16" fill="#996802" />
 
       
-      <g filter="url(#pinkVisorGlow)">
+      <g filter="url(#yellowVisorGlow)">
         
-        <rect x="24" y="21" width="6" height="3" fill="#26041b" />
-        <rect x="25" y="22" width="4" height="2" fill="#ff9ee3" />
+        <rect x="24" y="21" width="6" height="3" fill="#2b1d02" />
+        <rect x="25" y="22" width="4" height="2" fill="#fff385" />
         <rect x="25" y="22" width="2" height="1" fill="#ffffff" />
         
-        <rect x="34" y="21" width="6" height="3" fill="#26041b" />
-        <rect x="35" y="22" width="4" height="2" fill="#ff9ee3" />
+        <rect x="34" y="21" width="6" height="3" fill="#2b1d02" />
+        <rect x="35" y="22" width="4" height="2" fill="#fff385" />
         <rect x="35" y="22" width="2" height="1" fill="#ffffff" />
       </g>
 
       
-      <g fill="#26041b">
+      <g fill="#2b1d02">
         <rect x="25" y="27" width="2" height="2" />
         <rect x="29" y="27" width="1" height="2" />
         <rect x="34" y="27" width="1" height="2" />
@@ -128,123 +131,123 @@
 
     
     <g id="gorget">
-      <rect x="22" y="38" width="20" height="2" fill="#26041b" />
-      <rect x="24" y="38" width="16" height="2" fill="#730a50" />
-      <rect x="26" y="38" width="12" height="1" fill="#d9239c" />
+      <rect x="22" y="38" width="20" height="2" fill="#2b1d02" />
+      <rect x="24" y="38" width="16" height="2" fill="#855a02" />
+      <rect x="26" y="38" width="12" height="1" fill="#e6ac00" />
     </g>
 
     
     <g id="pauldrons">
       
-      <rect x="9" y="36" width="2" height="2" fill="#26041b" />
-      <rect x="10" y="38" width="12" height="2" fill="#26041b" />
-      <rect x="8" y="40" width="2" height="10" fill="#26041b" />
-      <rect x="10" y="50" width="12" height="2" fill="#26041b" />
-      <rect x="10" y="40" width="12" height="10" fill="#c71c8e" />
-      <rect x="10" y="40" width="10" height="2" fill="#ff9ee3" />
-      <rect x="10" y="42" width="2" height="6" fill="#ff54c6" />
-      <rect x="10" y="45" width="12" height="1" fill="#26041b" />
-      <rect x="10" y="48" width="12" height="2" fill="#730a50" />
+      <rect x="9" y="36" width="2" height="2" fill="#2b1d02" />
+      <rect x="10" y="38" width="12" height="2" fill="#2b1d02" />
+      <rect x="8" y="40" width="2" height="10" fill="#2b1d02" />
+      <rect x="10" y="50" width="12" height="2" fill="#2b1d02" />
+      <rect x="10" y="40" width="12" height="10" fill="#d99b09" />
+      <rect x="10" y="40" width="10" height="2" fill="#fff078" />
+      <rect x="10" y="42" width="2" height="6" fill="#ffe033" />
+      <rect x="10" y="45" width="12" height="1" fill="#2b1d02" />
+      <rect x="10" y="48" width="12" height="2" fill="#855a02" />
 
       
-      <rect x="53" y="36" width="2" height="2" fill="#26041b" />
-      <rect x="42" y="38" width="12" height="2" fill="#26041b" />
-      <rect x="54" y="40" width="2" height="10" fill="#26041b" />
-      <rect x="42" y="50" width="12" height="2" fill="#26041b" />
-      <rect x="42" y="40" width="12" height="10" fill="#ad157a" />
-      <rect x="42" y="40" width="10" height="2" fill="#ff6ed0" />
-      <rect x="52" y="40" width="2" height="10" fill="#730a50" />
-      <rect x="42" y="45" width="12" height="1" fill="#26041b" />
-      <rect x="42" y="48" width="12" height="2" fill="#4d0535" />
+      <rect x="53" y="36" width="2" height="2" fill="#2b1d02" />
+      <rect x="42" y="38" width="12" height="2" fill="#2b1d02" />
+      <rect x="54" y="40" width="2" height="10" fill="#2b1d02" />
+      <rect x="42" y="50" width="12" height="2" fill="#2b1d02" />
+      <rect x="42" y="40" width="12" height="10" fill="#c78c06" />
+      <rect x="42" y="40" width="10" height="2" fill="#ffea4d" />
+      <rect x="52" y="40" width="2" height="10" fill="#855a02" />
+      <rect x="42" y="45" width="12" height="1" fill="#2b1d02" />
+      <rect x="42" y="48" width="12" height="2" fill="#593b01" />
     </g>
 
     
     <g id="chestplate">
       
-      <rect x="20" y="40" width="24" height="2" fill="#26041b" />
-      <rect x="20" y="42" width="2" height="14" fill="#26041b" />
-      <rect x="42" y="42" width="2" height="14" fill="#26041b" />
+      <rect x="20" y="40" width="24" height="2" fill="#2b1d02" />
+      <rect x="20" y="42" width="2" height="14" fill="#2b1d02" />
+      <rect x="42" y="42" width="2" height="14" fill="#2b1d02" />
 
       
-      <rect x="22" y="40" width="20" height="16" fill="#c71c8e" />
+      <rect x="22" y="40" width="20" height="16" fill="#d99b09" />
       
-      <rect x="22" y="40" width="18" height="2" fill="#ff6ed0" />
-      <rect x="24" y="42" width="6" height="4" fill="#ff9ee3" />
-      <rect x="22" y="42" width="2" height="12" fill="#eb38b0" />
+      <rect x="22" y="40" width="18" height="2" fill="#ffea4d" />
+      <rect x="24" y="42" width="6" height="4" fill="#fff078" />
+      <rect x="22" y="42" width="2" height="12" fill="#f5be18" />
       
-      <rect x="31" y="40" width="2" height="15" fill="#820c5b" />
-      <rect x="40" y="42" width="2" height="14" fill="#730a50" />
+      <rect x="31" y="40" width="2" height="15" fill="#996802" />
+      <rect x="40" y="42" width="2" height="14" fill="#855a02" />
 
       
-      <rect x="25" y="44" width="1" height="1" fill="#ffe6f7" />
-      <rect x="38" y="44" width="1" height="1" fill="#ff6ed0" />
+      <rect x="25" y="44" width="1" height="1" fill="#fffbe0" />
+      <rect x="38" y="44" width="1" height="1" fill="#ffea4d" />
     </g>
 
     
     <g id="gauntlets">
       
-      <rect x="11" y="52" width="9" height="2" fill="#26041b" />
-      <rect x="11" y="58" width="9" height="2" fill="#26041b" />
-      <rect x="11" y="54" width="9" height="4" fill="#ad157a" />
-      <rect x="11" y="54" width="7" height="1" fill="#ff9ee3" />
-      <rect x="18" y="54" width="2" height="4" fill="#5e0741" />
+      <rect x="11" y="52" width="9" height="2" fill="#2b1d02" />
+      <rect x="11" y="58" width="9" height="2" fill="#2b1d02" />
+      <rect x="11" y="54" width="9" height="4" fill="#c78c06" />
+      <rect x="11" y="54" width="7" height="1" fill="#fff078" />
+      <rect x="18" y="54" width="2" height="4" fill="#6e4a02" />
 
       
-      <rect x="44" y="52" width="9" height="2" fill="#26041b" />
-      <rect x="44" y="58" width="9" height="2" fill="#26041b" />
-      <rect x="44" y="54" width="9" height="4" fill="#9c126e" />
-      <rect x="44" y="54" width="6" height="1" fill="#ff54c6" />
-      <rect x="51" y="54" width="2" height="4" fill="#4d0535" />
+      <rect x="44" y="52" width="9" height="2" fill="#2b1d02" />
+      <rect x="44" y="58" width="9" height="2" fill="#2b1d02" />
+      <rect x="44" y="54" width="9" height="4" fill="#b37c04" />
+      <rect x="44" y="54" width="6" height="1" fill="#ffe033" />
+      <rect x="51" y="54" width="2" height="4" fill="#593b01" />
     </g>
 
     
     <g id="belt-and-tassets">
-      <rect x="20" y="54" width="24" height="2" fill="#26041b" />
-      <rect x="22" y="54" width="20" height="2" fill="#4d0535" />
+      <rect x="20" y="54" width="24" height="2" fill="#2b1d02" />
+      <rect x="22" y="54" width="20" height="2" fill="#593b01" />
       
-      <rect x="29" y="53" width="6" height="4" fill="#26041b" />
-      <rect x="30" y="54" width="4" height="2" fill="#ff9ee3" />
+      <rect x="29" y="53" width="6" height="4" fill="#2b1d02" />
+      <rect x="30" y="54" width="4" height="2" fill="#fff078" />
       <rect x="30" y="54" width="2" height="1" fill="#ffffff" />
 
       
-      <rect x="20" y="56" width="10" height="2" fill="#26041b" />
-      <rect x="20" y="58" width="10" height="3" fill="#ad157a" />
-      <rect x="20" y="58" width="8" height="1" fill="#ff6ed0" />
-      <rect x="20" y="61" width="10" height="1" fill="#26041b" />
+      <rect x="20" y="56" width="10" height="2" fill="#2b1d02" />
+      <rect x="20" y="58" width="10" height="3" fill="#c78c06" />
+      <rect x="20" y="58" width="8" height="1" fill="#ffea4d" />
+      <rect x="20" y="61" width="10" height="1" fill="#2b1d02" />
 
-      <rect x="34" y="56" width="10" height="2" fill="#26041b" />
-      <rect x="34" y="58" width="10" height="3" fill="#9c126e" />
-      <rect x="34" y="58" width="7" height="1" fill="#ff54c6" />
-      <rect x="34" y="61" width="10" height="1" fill="#26041b" />
+      <rect x="34" y="56" width="10" height="2" fill="#2b1d02" />
+      <rect x="34" y="58" width="10" height="3" fill="#b37c04" />
+      <rect x="34" y="58" width="7" height="1" fill="#ffe033" />
+      <rect x="34" y="61" width="10" height="1" fill="#2b1d02" />
     </g>
 
     
     <g id="greaves-and-boots">
       
-      <rect x="21" y="61" width="9" height="5" fill="#26041b" />
-      <rect x="22" y="61" width="7" height="4" fill="#c71c8e" />
-      <rect x="22" y="61" width="2" height="4" fill="#ff9ee3" />
-      <rect x="27" y="61" width="2" height="4" fill="#5e0741" />
-      <rect x="20" y="65" width="10" height="2" fill="#26041b" />
-      <rect x="21" y="65" width="8" height="1" fill="#9c126e" />
+      <rect x="21" y="61" width="9" height="5" fill="#2b1d02" />
+      <rect x="22" y="61" width="7" height="4" fill="#d99b09" />
+      <rect x="22" y="61" width="2" height="4" fill="#fff078" />
+      <rect x="27" y="61" width="2" height="4" fill="#6e4a02" />
+      <rect x="20" y="65" width="10" height="2" fill="#2b1d02" />
+      <rect x="21" y="65" width="8" height="1" fill="#b37c04" />
 
       
-      <rect x="34" y="61" width="9" height="5" fill="#26041b" />
-      <rect x="35" y="61" width="7" height="4" fill="#ad157a" />
-      <rect x="35" y="61" width="2" height="4" fill="#ff54c6" />
-      <rect x="40" y="61" width="2" height="4" fill="#4d0535" />
-      <rect x="34" y="65" width="10" height="2" fill="#26041b" />
-      <rect x="35" y="65" width="8" height="1" fill="#820c5b" />
+      <rect x="34" y="61" width="9" height="5" fill="#2b1d02" />
+      <rect x="35" y="61" width="7" height="4" fill="#c78c06" />
+      <rect x="35" y="61" width="2" height="4" fill="#ffe033" />
+      <rect x="40" y="61" width="2" height="4" fill="#593b01" />
+      <rect x="34" y="65" width="10" height="2" fill="#2b1d02" />
+      <rect x="35" y="65" width="8" height="1" fill="#996802" />
     </g>
 
     
-    <g id="pink-sparks" filter="url(#dukeBloom)">
-      <rect x="14" y="14" width="2" height="2" fill="#ffb8e9" />
+    <g id="yellow-sparks" filter="url(#kingBloom)">
+      <rect x="14" y="14" width="2" height="2" fill="#fff7b8" />
       <rect x="48" y="12" width="2" height="2" fill="#ffffff" />
-      <rect x="5" y="28" width="2" height="2" fill="#ff54c6" />
-      <rect x="57" y="26" width="2" height="2" fill="#ffb8e9" />
-      <rect x="6" y="56" width="2" height="2" fill="#ff38b8" />
-      <rect x="56" y="58" width="2" height="2" fill="#ff9ee3" />
+      <rect x="5" y="28" width="2" height="2" fill="#ffe033" />
+      <rect x="57" y="26" width="2" height="2" fill="#fff7b8" />
+      <rect x="6" y="56" width="2" height="2" fill="#ffd41c" />
+      <rect x="56" y="58" width="2" height="2" fill="#fff078" />
     </g>
 
   </g>
